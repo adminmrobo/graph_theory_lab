@@ -66,6 +66,7 @@
 ## 구성
 
 - `index.html`, `NN_*.html`, `practice/index.html` — 페이지 (외부 라이브러리 없음, 글꼴만 외부 요청, 브라우저 저장소 사용 안 함)
+- 부록: [appendix_curvature.html](https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.html) — 트리는 왜 말안장을 좋아할까 — 휘어진 공간에 그래프 그리기
 - `content/` — 장별 내용 데이터, `tools/build.py` — 조립 (`python3 tools/build.py`)
 - `assets/` — 공용 스타일·캐릭터·퀴즈·대결(`lab.css`, `lab.js`, `sprites.js`), 그림 실험 20개(`src/g1~g3.js` → `widgets.js`), 실전 연습장(`practice.js`), 지식 색인·꾸러미(`js/kgx.js`)
 - `img/source/` — 원자료 인포그래픽 9장, `img/cover/` — 표지 11장(16비트 픽셀아트, 1920×1080), `img/scene/` — 장면 그림 9장(각 장 1단계 비유 상자), `img/og/` — 공유 미리보기(표지에서 자름)
@@ -133,6 +134,7 @@ This series is available in the original Korean and in 6 translated editions.
 ## Structure
 
 - `index.html`, `NN_*.html`, `practice/index.html` — pages (no external libraries; only fonts are loaded externally; no browser storage used)
+- Appendix: [appendix_curvature.html](https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.en.html) — Why trees love saddles — drawing graphs in curved space
 - `content/` — per-chapter content data; `tools/build.py` — assembly (`python3 tools/build.py`)
 - `assets/` — shared styles, characters, quizzes, and showdowns (`lab.css`, `lab.js`, `sprites.js`); 20 picture experiments (`src/g1~g3.js` → `widgets.js`); practice halls (`practice.js`); knowledge index and bundle (`js/kgx.js`)
 - `img/source/` — the nine original infographic sheets; `img/cover/` — 11 cover images (16-bit pixel art, 1920×1080); `img/scene/` — 9 scene images (one analogy box per chapter's Stage 1); `img/og/` — share previews (cropped from the covers)
@@ -200,6 +202,7 @@ Original infographic: @eeanimation (provided by the user). Character art uses th
 ## 构成
 
 - `index.html`、`NN_*.html`、`practice/index.html` —— 页面（不使用外部库，仅外部请求字体，不使用浏览器存储）
+- 附录: [appendix_curvature.html](https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.zh.html) — 树为什么喜欢马鞍面 — 在弯曲空间里画图
 - `content/` —— 各章内容数据，`tools/build.py` —— 组装（`python3 tools/build.py`）
 - `assets/` —— 共用样式·角色·测验·对决（`lab.css`、`lab.js`、`sprites.js`），20个图示实验（`src/g1~g3.js` → `widgets.js`），实战练习场（`practice.js`），知识索引·资料包（`js/kgx.js`）
 - `img/source/` —— 原始信息图9张，`img/cover/` —— 封面11张（16位像素风，1920×1080），`img/scene/` —— 场景图9张（每章第1阶段的比喻框），`img/og/` —— 分享预览（从封面裁切）
@@ -267,6 +270,7 @@ Original infographic: @eeanimation (provided by the user). Character art uses th
 ## 構成
 
 - `index.html`、`NN_*.html`、`practice/index.html` — ページ（外部ライブラリなし、フォントのみ外部から取得、ブラウザの保存領域は使わない）
+- 付録: [appendix_curvature.html](https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.ja.html) — 木はなぜ鞍が好きなのか — 曲がった空間にグラフを描く
 - `content/` — 章ごとの内容データ、`tools/build.py` — 組み立て（`python3 tools/build.py`）
 - `assets/` — 共通のスタイル・キャラクター・クイズ・対決（`lab.css`、`lab.js`、`sprites.js`）、図の実験20種（`src/g1~g3.js` → `widgets.js`）、実践演習場（`practice.js`）、知識索引・パッケージ（`js/kgx.js`）
 - `img/source/` — 元の図解9枚、`img/cover/` — 表紙11枚（16ビットのドット絵、1920×1080）、`img/scene/` — 場面の絵9枚（各章の段階1のたとえの枠）、`img/og/` — 共有プレビュー（表紙から切り出し）
@@ -334,6 +338,7 @@ Bu seriya koreys asl nusxasi va 6 ta tarjima varianti bilan koʻriladi.
 ## Tuzilishi
 
 - `index.html`, `NN_*.html`, `practice/index.html` — sahifalar (tashqi kutubxona yoʻq, faqat shrift tashqaridan yuklanadi, brauzer xotirasi ishlatilmaydi)
+- Ilova: [appendix_curvature.html](https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.uz.html) — Daraxtlar nega egarni yoqtiradi — egri fazoda graf chizish
 - `content/` — boblar maʼlumoti, `tools/build.py` — yigʻish (`python3 tools/build.py`)
 - `assets/` — umumiy uslub, personajlar, test va duel (`lab.css`, `lab.js`, `sprites.js`), 20 ta rasmli tajriba (`src/g1~g3.js` → `widgets.js`), amaliy mashq maydoni (`practice.js`), bilimlar indeksi va toʻplam (`js/kgx.js`)
 - `img/source/` — asl infografika 9 varaq, `img/cover/` — 11 muqova (16-bit piksel art, 1920×1080), `img/scene/` — 9 sahna rasmi (har bobning 1-bosqich oʻxshatish qutisi), `img/og/` — ulashish uchun oldindan koʻrinish (muqovadan kesilgan)
@@ -401,6 +406,7 @@ Asl infografika: @eeanimation (siz taqdim etgan). Personaj rasmlari laboratoriya
 ## Состав
 
 - `index.html`, `NN_*.html`, `practice/index.html` — страницы (без внешних библиотек, внешний запрос только для шрифта, хранилище браузера не используется)
+- Приложение: [appendix_curvature.html](https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.ru.html) — Почему деревья любят седло — рисуем графы в искривлённом пространстве
 - `content/` — данные глав, `tools/build.py` — сборка (`python3 tools/build.py`)
 - `assets/` — общие стили, персонажи, квизы и дуэли (`lab.css`, `lab.js`, `sprites.js`), 20 опытов с рисунками (`src/g1~g3.js` → `widgets.js`), практический полигон (`practice.js`), указатель знаний и набор (`js/kgx.js`)
 - `img/source/` — 9 исходных инфографик, `img/cover/` — 11 обложек (пиксель-арт 16-бит, 1920×1080), `img/scene/` — 9 сценических иллюстраций (блок аналогии в шаге 1 каждой главы), `img/og/` — превью для шеринга (вырезано из обложек)
@@ -468,6 +474,7 @@ Loạt bài này có bản tiếng Hàn gốc và 6 bản dịch.
 ## Cấu trúc
 
 - `index.html`, `NN_*.html`, `practice/index.html` — các trang (không dùng thư viện bên ngoài, chỉ tải phông chữ từ bên ngoài, không dùng bộ nhớ trình duyệt)
+- Phụ lục: [appendix_curvature.html](https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.vi.html) — Vì sao cây thích yên ngựa — vẽ đồ thị trong không gian cong
 - `content/` — dữ liệu nội dung từng chương, `tools/build.py` — lắp ráp (`python3 tools/build.py`)
 - `assets/` — kiểu dáng, nhân vật, quiz, đấu dùng chung (`lab.css`, `lab.js`, `sprites.js`), 20 thí nghiệm hình ảnh (`src/g1~g3.js` → `widgets.js`), sân luyện thực chiến (`practice.js`), chỉ mục tri thức và gói dữ liệu (`js/kgx.js`)
 - `img/source/` — 9 infographic gốc, `img/cover/` — 11 ảnh bìa (pixel art 16-bit, 1920×1080), `img/scene/` — 9 ảnh tình huống (hộp ví von ở bước 1 mỗi chương), `img/og/` — ảnh xem trước khi chia sẻ (cắt từ ảnh bìa)
