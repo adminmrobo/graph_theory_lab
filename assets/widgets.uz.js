@@ -496,19 +496,19 @@ W.dijk=function(el,o){
 W.bfs=function(el,o){
   var Wd=12,Hd=7,wall={},PRE={none:[],wall:['5,0','5,1','5,2','5,3','5,4','5,5'],maze:['2,0','2,1','2,2','2,3','2,4','5,2','5,3','5,4','5,5','5,6','8,0','8,1','8,2','8,3','8,4','10,4','10,5','9,4'],block:['5,0','5,1','5,2','5,3','5,4','5,5','5,6']};
   var c=ctrl(el);radio(c,'Xarita:',[['none','Boʻsh hovli'],['wall','Bitta devor'],['maze','Labirint'],['block','Butunlay tiqilgan']],'maze',function(v){set(v);});
-  H('p','note','Kvadratni bossangiz devor qo\'yasiz yoki buzasiz. Start (S, chap yuqori)dan qadamlar soni bo\'yicha rang to\'qlashadi, finish (G, o\'ng pastki)gacha eng qisqa yo\'l qizil nuqtalar bilan ko\'rsatiladi.',el);
+  H('p','note','Katakni bossangiz devor qo\'yasiz yoki buzasiz. Start (S, chap yuqori)dan qadamlar soni bo\'yicha rang to\'qlashadi, finish (G, o\'ng pastki)gacha eng qisqa yo\'l qizil nuqtalar bilan ko\'rsatiladi.',el);
   var s=svg(el,640,380,'Panjara labirintida kenglik boʻyicha qidiruv'),ou=out(el);
   function set(k){wall={};PRE[k].forEach(function(x){wall[x]=1;});draw();}
   function draw(){var dist={},prev={},q=['0,0'];dist['0,0']=0;while(q.length){var cur=q.shift(),xy=cur.split(',').map(Number);[[1,0],[-1,0],[0,1],[0,-1]].forEach(function(d){var nx=xy[0]+d[0],ny=xy[1]+d[1],kk=nx+','+ny;if(nx<0||ny<0||nx>=Wd||ny>=Hd||wall[kk]||dist[kk]!=null)return;dist[kk]=dist[cur]+1;prev[kk]=cur;q.push(kk);});}
     var G=(Wd-1)+','+(Hd-1),path={};if(dist[G]!=null){var v=G;while(v){path[v]=1;v=prev[v];}}var mx=Math.max.apply(null,Object.keys(dist).map(function(k){return dist[k];}));
     s.innerHTML='';var cs=50,x0=20,y0=15;
     for(var y=0;y<Hd;y++)for(var x=0;x<Wd;x++){(function(x,y){var k=x+','+y,dd=dist[k],fill=wall[k]?'#33414e':dd==null?'#f1f4f7':'rgba(15,124,122,'+(0.12+0.75*dd/Math.max(1,mx))+')';
-      var r=E('rect',{x:x0+x*cs,y:y0+y*cs,width:cs-3,height:cs-3,rx:4,fill:fill,tabindex:0,role:'button','aria-label':'kvadrat '+(x+1)+', '+(y+1)+(wall[k]?' devor':dd!=null?' '+dd+'qadam':'')},s);r.style.cursor='pointer';
+      var r=E('rect',{x:x0+x*cs,y:y0+y*cs,width:cs-3,height:cs-3,rx:4,fill:fill,tabindex:0,role:'button','aria-label':'katak '+(x+1)+', '+(y+1)+(wall[k]?' devor':dd!=null?' '+dd+' qadam':'')},s);r.style.cursor='pointer';
       function tg(){if(k==='0,0'||k===G)return;if(wall[k])delete wall[k];else wall[k]=1;draw();}r.addEventListener('click',tg);r.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();tg();}});
       if(dd!=null&&!wall[k])tx(s,x0+x*cs+(dd>9?12:18),y0+y*cs+30,String(dd),{'font-size':14,fill:dd/Math.max(1,mx)>0.5?'#fff':C.k});
       if(path[k])E('circle',{cx:x0+x*cs+cs/2-1.5,cy:y0+y*cs+cs/2+12,r:5,fill:C.r},s);})(x,y);}
     tx(s,x0+6,y0+20,'S',{'font-size':16,'font-weight':700,fill:C.r});tx(s,x0+(Wd-1)*cs+30,y0+(Hd-1)*cs+20,'G',{'font-size':16,'font-weight':700,fill:C.r});
-    ou.innerHTML=dist[G]!=null?'<p class="g">S dan G gacha eng qisqa yoʻl: <b>'+dist[G]+'qadam</b>. Yetib boradigan kvadratlar '+Object.keys(dist).length+'ta.</p><p class="note">Kenglik boʻyicha qidiruv (BFS) avval 1 qadamdagi kvadratlarni, soʻng 2 qadamdagilarni koʻrib tarqaladi. Har bir chiziq og\'irligi bir xil boʻlsa (bir qadam = bir xil xarajat), shu oʻzi eng qisqa masofani beradi.</p>':'<p class="r">G ga boradigan yoʻl yoʻq. Ikki kvadrat turli bogʻlanish komponentlarida (3-bob).</p>';}
+    ou.innerHTML=dist[G]!=null?'<p class="g">S dan G gacha eng qisqa yoʻl: <b>'+dist[G]+' qadam</b>. Yetib boradigan kataklar '+Object.keys(dist).length+' ta.</p><p class="note">Kenglik boʻyicha qidiruv (BFS) avval 1 qadamdagi kataklarni, soʻng 2 qadamdagilarni koʻrib tarqaladi. Har bir chiziq og\'irligi bir xil boʻlsa (bir qadam = bir xil xarajat), shu oʻzi eng qisqa masofani beradi.</p>':'<p class="r">G ga boradigan yoʻl yoʻq. Ikki katak turli bogʻlanish komponentlarida (3-bob).</p>';}
   set('maze');
 };
 
